@@ -1,0 +1,17 @@
+PASS aes / Ed25519
+PASS aes / RSA-PSS
+PASS chacha / Ed25519
+PASS chacha / RSA-PSS
+PASS empty
+PASS same name
+PASS 64 MiB
+PASS rejected changed
+PASS rejected signature
+PASS rejected nonce
+PASS rejected path
+PASS rejected limit
+PASS rejected partial
+PASS rejected foreign signer
+PASS rejected untrusted server
+PASS server still available
+PASS Swing panel: button to receipt
