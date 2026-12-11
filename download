@@ -1,0 +1,10 @@
+build/
+dist/
+*.p12
+*.cer
+*.part
+client-keys/
+server-keys/
+inbox/
+.idea/
+*.iml
